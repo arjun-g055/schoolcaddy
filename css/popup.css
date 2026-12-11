@@ -1,0 +1,50 @@
+body {
+    background-color: #FFC40D;
+}
+
+button {
+    margin-top:5px;
+    background-color: #A7A9AC;
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+}
+
+#manageurls {
+    margin-top:5px;
+    border:2px solid black;
+    margin-bottom: 10px;
+}
+
+table {
+    border: 1px solid #881F46;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width:100%;
+}
+th,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th,
+td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid black;
+}
+
+th {
+    background-color: #881F46;
+    color: white;
+}
+
+td {
+    background-color: white;
+}
+
+tbody>tr>:nth-child(odd){
+    width:5px;
+    }

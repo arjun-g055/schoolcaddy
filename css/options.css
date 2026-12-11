@@ -1,0 +1,85 @@
+body {
+    background-color: #FFC40D;
+}
+
+button {
+    background-color: #A7A9AC;
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+}
+
+#linkSubmit {
+    background-color: #A7A9AC;
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+}
+
+#fileinput {
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+}
+
+input #file-input-button {
+    background-color: #A7A9AC;
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+}
+
+
+table {
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 20px;
+   }
+
+   th,
+   td {
+    border: 1px solid black;
+    border-collapse: collapse;
+   }
+
+   th,
+   td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid black;
+   }
+
+   th {
+    background-color: #881F46;
+    color: white;
+   }
+
+   td {
+    background-color: white;
+   }
+
+   h1 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+   }
+
+   #fileInputLbl {
+    padding: 10px;
+    background-color: #A7A9AC;
+    color: #881F46;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+    border: 2px solid black;
+     }
+
+
+
+.fileInput[type="file"] {
+    display: none;
+}
